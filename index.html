@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karthikeyan PK – Software Engineer Portfolio</title>
+  <meta name="description" content="Karthikeyan PK – Futuristic Software Engineer Portfolio. Turning curiosity into code and ideas into reality." />
+  <meta name="keywords" content="Karthikeyan PK, Software Engineer, Web Developer, React, JavaScript, Portfolio" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- Star Canvas -->
+  <canvas id="star-canvas"></canvas>
+
+  <!-- Nebula Background -->
+  <div class="nebula-layer"></div>
+
+  <!-- Floating Debris -->
+  <div class="floating-debris" style="width:120px;height:120px;left:8%;top:15%;background:radial-gradient(circle,rgba(79,195,247,0.3),transparent);--debris-dur:18s;--debris-delay:0s;"></div>
+  <div class="floating-debris" style="width:80px;height:80px;left:88%;top:25%;background:radial-gradient(circle,rgba(179,136,255,0.4),transparent);--debris-dur:24s;--debris-delay:3s;"></div>
+  <div class="floating-debris" style="width:60px;height:60px;left:20%;top:60%;background:radial-gradient(circle,rgba(0,229,255,0.3),transparent);--debris-dur:20s;--debris-delay:6s;"></div>
+  <div class="floating-debris" style="width:100px;height:100px;left:75%;top:70%;background:radial-gradient(circle,rgba(79,195,247,0.2),transparent);--debris-dur:28s;--debris-delay:2s;"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">KPK</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ============================
+         HERO SECTION
+    ============================ -->
+    <section id="hero">
+      <div class="orbit-container">
+        <div class="orbit-ring">
+          <div class="orbit-dot"></div>
+        </div>
+        <div class="orbit-ring">
+          <div class="orbit-dot"></div>
+        </div>
+        <div class="orbit-ring">
+          <div class="orbit-dot"></div>
+        </div>
+        <div class="hero-sphere"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-badge">⚡ Available for opportunities</div>
+        <h1 class="hero-name">Karthikeyan PK</h1>
+        <p class="hero-title">Software Engineer</p>
+        <p class="hero-tagline">"Turning <em>curiosity</em> into code and <em>ideas</em> into reality."</p>
+        <div class="hero-buttons">
+          <a href="#experience" class="btn btn-primary" id="btn-experience">
+            View Experience
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-outline" id="btn-contact">
+            Contact Me
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============================
+         ABOUT SECTION
+    ============================ -->
+    <section id="about">
+      <div class="section-inner">
+        <div class="section-label fade-in">
+          <span>01 — About</span>
+        </div>
+        <h2 class="section-title fade-in fade-in-delay-1">
+          <span class="gradient-text">The Mind Behind</span><br>the Code
+        </h2>
+
+        <div class="glass-card about-card fade-in fade-in-delay-2">
+          <div class="about-glyph">
+            <div class="glyph-core"></div>
+            <div class="glyph-ring">
+              <div class="glyph-node"></div>
+            </div>
+            <div class="glyph-ring">
+              <div class="glyph-node" style="background:var(--neon-violet);box-shadow:0 0 12px var(--neon-violet);"></div>
+            </div>
+          </div>
+
+          <div class="about-text">
+            <h3>Hello, Universe 🌌</h3>
+            <p>
+              I'm a passionate software engineer who builds intuitive, high-performance web applications from end to end. Whether it's crafting pixel-perfect frontends or architecting robust backend systems, I thrive at the intersection of creativity and engineering.
+            </p>
+            <p>
+              Problem-solving isn't just what I do — it's how I think. I approach every challenge with curiosity, dissecting complex requirements and reassembling them into elegant, maintainable solutions. Self-learning is my superpower; I'm always exploring new technologies and patterns to sharpen my craft.
+            </p>
+            <p>
+              When I'm not writing code, I'm thinking about it — imagining better architectures, smoother experiences, and systems that just <em>feel</em> right.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <div class="stat-num">6+</div>
+                <div class="stat-label">Skills Mastered</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num">∞</div>
+                <div class="stat-label">Curiosity Level</div>
+              </div>
+              <div class="stat">
+                <div class="stat-num">1</div>
+                <div class="stat-label">Internship</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         EXPERIENCE SECTION
+    ============================ -->
+    <section id="experience">
+      <div class="section-inner">
+        <div class="section-label fade-in">
+          <span>02 — Experience</span>
+        </div>
+        <h2 class="section-title fade-in fade-in-delay-1">
+          <span class="gradient-text">Mission</span> Log
+        </h2>
+
+        <div class="timeline">
+          <div class="timeline-item fade-in fade-in-delay-2">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <div class="exp-header">
+                <div>
+                  <div class="exp-role">Software Engineer Intern</div>
+                  <div class="exp-company">🚀 CodeMe</div>
+                </div>
+                <div class="exp-date">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                    <line x1="16" y1="2" x2="16" y2="6"/>
+                    <line x1="8" y1="2" x2="8" y2="6"/>
+                    <line x1="3" y1="10" x2="21" y2="10"/>
+                  </svg>
+                  11 June 2026 — 11 July 2026
+                </div>
+              </div>
+              <p class="exp-desc">
+                Worked on web development projects involving both frontend and backend tasks in a real-world engineering environment. Collaborated with a cross-functional team to deliver features within tight timelines, practiced agile development workflows, and participated in code reviews and sprint planning. Strengthened hands-on skills in version control and collaborative development using Git and GitHub.
+              </p>
+              <div class="exp-tags">
+                <span class="tag tag-blue">Frontend Development</span>
+                <span class="tag tag-blue">Backend Development</span>
+                <span class="tag tag-violet">Git &amp; GitHub</span>
+                <span class="tag tag-violet">Teamwork</span>
+                <span class="tag tag-blue">Problem Solving</span>
+                <span class="tag tag-violet">Agile Workflow</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         SKILLS SECTION
+    ============================ -->
+    <section id="skills">
+      <div class="section-inner">
+        <div class="section-label fade-in">
+          <span>03 — Skills</span>
+        </div>
+        <h2 class="section-title fade-in fade-in-delay-1">
+          <span class="gradient-text">Cosmic</span> Arsenal
+        </h2>
+
+        <div class="skills-universe">
+          <!-- JavaScript -->
+          <div class="glass-card skill-node fade-in fade-in-delay-1"
+               style="--float-dur:5.5s;--float-delay:0s;--skill-bg:rgba(255,214,0,0.1);--skill-border:rgba(255,214,0,0.25);--skill-glow:rgba(255,214,0,0.3);--skill-color:linear-gradient(90deg,#f7df1e,#f0c614);--skill-level:88%;">
+            <div class="skill-icon-wrap">🟨</div>
+            <div class="skill-name">JavaScript</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">Advanced</div>
+            <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+          </div>
+
+          <!-- Python -->
+          <div class="glass-card skill-node fade-in fade-in-delay-2"
+               style="--float-dur:6s;--float-delay:0.5s;--skill-bg:rgba(55,118,171,0.12);--skill-border:rgba(55,118,171,0.3);--skill-glow:rgba(55,118,171,0.3);--skill-color:linear-gradient(90deg,#3776ab,#4fc3f7);--skill-level:82%;">
+            <div class="skill-icon-wrap">🐍</div>
+            <div class="skill-name">Python</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">Proficient</div>
+            <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+          </div>
+
+          <!-- HTML -->
+          <div class="glass-card skill-node fade-in fade-in-delay-3"
+               style="--float-dur:4.8s;--float-delay:1s;--skill-bg:rgba(228,77,38,0.1);--skill-border:rgba(228,77,38,0.25);--skill-glow:rgba(228,77,38,0.3);--skill-color:linear-gradient(90deg,#e44d26,#f16529);--skill-level:95%;">
+            <div class="skill-icon-wrap">🔶</div>
+            <div class="skill-name">HTML</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">Expert</div>
+            <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+          </div>
+
+          <!-- React -->
+          <div class="glass-card skill-node fade-in fade-in-delay-1"
+               style="--float-dur:7s;--float-delay:0.8s;--skill-bg:rgba(0,212,255,0.08);--skill-border:rgba(0,212,255,0.2);--skill-glow:rgba(0,212,255,0.25);--skill-color:linear-gradient(90deg,#00d4ff,#61dafb);--skill-level:78%;">
+            <div class="skill-icon-wrap">⚛️</div>
+            <div class="skill-name">React</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">Proficient</div>
+            <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+          </div>
+
+          <!-- Git -->
+          <div class="glass-card skill-node fade-in fade-in-delay-2"
+               style="--float-dur:5.2s;--float-delay:1.5s;--skill-bg:rgba(240,80,50,0.1);--skill-border:rgba(240,80,50,0.25);--skill-glow:rgba(240,80,50,0.3);--skill-color:linear-gradient(90deg,#f05032,#ff7043);--skill-level:85%;">
+            <div class="skill-icon-wrap">🌿</div>
+            <div class="skill-name">Git</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">Advanced</div>
+            <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+          </div>
+
+          <!-- GitHub -->
+          <div class="glass-card skill-node fade-in fade-in-delay-3"
+               style="--float-dur:6.5s;--float-delay:0.3s;--skill-bg:rgba(140,140,140,0.08);--skill-border:rgba(140,140,140,0.2);--skill-glow:rgba(200,200,200,0.2);--skill-color:linear-gradient(90deg,#8c8c8c,#e8f4fd);--skill-level:85%;">
+            <div class="skill-icon-wrap">🐙</div>
+            <div class="skill-name">GitHub</div>
+            <div style="font-size:0.78rem;color:var(--text-muted);">Advanced</div>
+            <div class="skill-bar-wrap"><div class="skill-bar"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         CONTACT SECTION
+    ============================ -->
+    <section id="contact">
+      <div class="section-inner">
+        <div class="section-label fade-in">
+          <span>04 — Contact</span>
+        </div>
+        <h2 class="section-title fade-in fade-in-delay-1">
+          <span class="gradient-text">Open</span> a Channel
+        </h2>
+
+        <div class="contact-grid">
+          <!-- Info card -->
+          <div class="glass-card contact-info-card fade-in fade-in-delay-2" style="position:relative;">
+            <div class="contact-orbs">
+              <div class="contact-orb" style="left:10%;top:20%;--orb-dur:7s;--orb-delay:0s;"></div>
+              <div class="contact-orb" style="left:80%;top:60%;background:var(--neon-violet);box-shadow:0 0 12px var(--neon-violet);--orb-dur:9s;--orb-delay:2s;"></div>
+              <div class="contact-orb" style="left:60%;top:10%;background:var(--neon-cyan);box-shadow:0 0 12px var(--neon-cyan);--orb-dur:6s;--orb-delay:4s;width:4px;height:4px;"></div>
+              <div class="contact-orb" style="left:30%;top:85%;--orb-dur:11s;--orb-delay:1s;width:5px;height:5px;"></div>
+            </div>
+            <div style="position:relative;z-index:1;">
+              <h3 class="contact-info-title">Let's Connect</h3>
+              <p class="contact-info-sub">
+                Whether you have a project idea, a collaboration proposal, or just want to say hello — I'm only a message away. Let's build something extraordinary.
+              </p>
+              <div class="contact-item">
+                <div class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-item-label">Email</div>
+                  <div class="contact-item-value">karthikeyanpk2926@gmail.com</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" style="background:rgba(179,136,255,0.08);border-color:rgba(179,136,255,0.2);color:var(--neon-violet);">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-item-label">GitHub</div>
+                  <div class="contact-item-value">github.com/karthikeyanpk</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" style="background:rgba(0,229,255,0.08);border-color:rgba(0,229,255,0.2);color:var(--neon-cyan);">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-item-label">Status</div>
+                  <div class="contact-item-value" style="color:var(--neon-cyan);">🟢 Open to opportunities</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form card -->
+          <div class="glass-card form-card fade-in fade-in-delay-3">
+            <h3 class="form-title">Send a Transmission</h3>
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="form-name">Name</label>
+                  <input class="form-input" type="text" id="form-name" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="form-email">Email</label>
+                  <input class="form-input" type="email" id="form-email" placeholder="your@email.com" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="form-subject">Subject</label>
+                <input class="form-input" type="text" id="form-subject" placeholder="What's this about?" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="form-message">Message</label>
+                <textarea class="form-textarea" id="form-message" placeholder="Your message, floating in the void..." required></textarea>
+              </div>
+              <button type="submit" class="btn-send" id="btn-send">
+                🚀 Launch Message
+              </button>
+              <div class="form-success" id="form-success">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="9 12 11 14 15 10"/>
+                </svg>
+                <strong>Message Transmitted!</strong>
+                <p style="color:var(--text-muted);margin-top:8px;font-size:0.9rem;">Thanks for reaching out. I'll get back to you soon.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-logo">KPK</div>
+    <p class="footer-tagline">"A floating digital universe, where ideas drift between the stars."</p>
+    <ul class="footer-nav">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <p class="footer-copy">
+      © 2026 <span>Karthikeyan PK</span>. Crafted with 💙 in the cosmos.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
